@@ -1,19 +1,39 @@
 # Hi 👋 I'm Swapnali Satpute
 
-🎓 Aspiring Data Scientist
+I'm interested in building practical AI applications using Python, Large Language Models, and Generative AI technologies.
 
-## Currently Learning
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- SQL
-- FastAPI
+Technical Skills
 
-## Interests
-- Data Analysis
-- Data Visualization
-- Machine Learning
+Programming: Python, SQL
 
-## Goal
-To become a Data Scientist and build real-world data projects.
+Libraries: Pandas, NumPy
+
+Generative AI: LLMs, Prompt Engineering, RAG
+
+Backend: FastAPI
+
+Database: MySQL
+
+Tools: Git, GitHub, VS Code
+
+Projects
+
+LLM-Powered Conversational Chatbot
+
+PDF Question Answering using RAG
+
+AI-Powered House Price Prediction
+
+Currently Learning
+
+Retrieval-Augmented Generation (RAG)
+
+LLM Application Development
+
+AI Agents and Tool Calling
+
+LangChain and LangGraph
+
+Career Goal
+
+To build useful AI-powered applications and grow as a GenAI Engineer.
